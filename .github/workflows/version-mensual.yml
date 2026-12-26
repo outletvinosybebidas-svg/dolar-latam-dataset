@@ -1,0 +1,17 @@
+name: Versión mensual
+on:
+  schedule:
+    - cron: '41 9 2 * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  version:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V="v$(date +%Y.%m)"
+          gh release view "$V" >/dev/null 2>&1 || gh release create "$V" data/*.csv --title "Datos $(date +%Y-%m)" --notes "Versión mensual del dataset. Fuente: https://dolaramerica.com (CC BY 4.0)."

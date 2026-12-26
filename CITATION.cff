@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Si usás estos datos, citá la fuente."
+title: "Dólar en América Latina: cotizaciones diarias, dólar blue y riesgo país de Argentina"
+type: dataset
+authors:
+  - name: "Equipo Dólar (dolaramerica.com)"
+url: "https://dolaramerica.com"
+repository-code: "https://github.com/outletvinosybebidas-svg/dolar-latam-dataset"
+license: CC-BY-4.0
+keywords: [dolar, tipo de cambio, america latina, dolar blue, riesgo pais, exchange rates]

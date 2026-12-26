@@ -1,0 +1,21 @@
+{
+  "fuente": "https://dolaramerica.com",
+  "licencia": "CC BY 4.0",
+  "archivos": {
+    "dolar-latam-diario.csv": {
+      "filas": 7202,
+      "desde": "2025-10-16",
+      "hasta": "2026-12-26"
+    },
+    "argentina-dolar-blue.csv": {
+      "filas": 5836,
+      "desde": "2011-01-03",
+      "hasta": "2026-12-25"
+    },
+    "argentina-riesgo-pais.csv": {
+      "filas": 7775,
+      "desde": "1999-01-22",
+      "hasta": "2026-12-25"
+    }
+  }
+}
