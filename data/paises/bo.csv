@@ -341,6 +341,7 @@ fecha,tipo,venta
 2026-12-24,oficial,11.68
 2026-12-25,oficial,11.68
 2026-12-26,oficial,11.68
+2026-12-27,oficial,11.68
 2026-07-31,binance,12.01
 2026-08-01,binance,11.69
 2026-08-02,binance,11.7
@@ -477,4 +478,5 @@ fecha,tipo,venta
 2026-12-23,binance,11.79
 2026-12-24,binance,11.82
 2026-12-25,binance,11.85
-2026-12-26,binance,11.89
+2026-12-26,binance,11.9
+2026-12-27,binance,11.9
