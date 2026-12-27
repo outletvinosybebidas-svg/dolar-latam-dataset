@@ -1,0 +1,11 @@
+{
+  "title": "Dólar en América Latina: cotizaciones diarias, dólar blue y riesgo país de Argentina",
+  "upload_type": "dataset",
+  "description": "<p>Cotización diaria del dólar en 16 países de América Latina, incluidos los mercados paralelos; dólar blue de Argentina desde 2011 y riesgo país (EMBI) desde 1999. Archivos CSV publicados por <a href=\"https://dolaramerica.com\">dolaramerica.com</a>.</p><p>Daily US dollar exchange rates for 16 Latin American countries, including parallel markets, plus Argentina's blue dollar since 2011 and country risk since 1999.</p><p>La serie de los 16 países empieza entre octubre de 2025 y agosto de 2026, según el país. Fines de semana y feriados repiten el último valor disponible. Fuentes y límites en el README y en la <a href=\"https://dolaramerica.com/es/metodologia/\">metodología</a>.</p>",
+  "creators": [{ "name": "Equipo Dólar (dolaramerica.com)" }],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "spa",
+  "keywords": ["dólar", "tipo de cambio", "América Latina", "dólar blue", "riesgo país", "exchange rates", "Latin America"],
+  "related_identifiers": [{ "identifier": "https://dolaramerica.com", "relation": "isDerivedFrom", "scheme": "url" }]
+}
