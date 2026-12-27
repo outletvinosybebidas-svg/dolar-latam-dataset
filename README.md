@@ -1,5 +1,7 @@
 # Dólar en América Latina: datos diarios abiertos
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25690510.svg)](https://doi.org/10.5281/zenodo.25690510)
+
 Cotización diaria del dólar en 16 países de América Latina, dólar blue de Argentina desde 2011 y riesgo país de Argentina desde 1999. Archivos CSV que se actualizan solos una vez por día. Los publica [dolaramerica.com](https://dolaramerica.com).
 
 *Daily US dollar exchange rates for 16 Latin American countries (including parallel markets), plus Argentina's "blue" dollar since 2011 and country risk since 1999. CSV, updated daily, CC BY 4.0.*
@@ -39,10 +41,12 @@ blue = df[(df.codigo == "ar") & (df.tipo == "blue")]
 
 ## Cómo citar
 
-> Dólar (dolaramerica.com), CC BY 4.0.
+> Equipo Dólar (dolaramerica.com). *Dólar en América Latina: cotizaciones diarias, dólar blue y riesgo país de Argentina* [dataset]. Zenodo. https://doi.org/10.5281/zenodo.25690510
+
+Ese DOI lleva siempre a la última versión archivada; cada versión mensual tiene además el suyo.
 
 GitHub genera la cita en otros formatos desde el botón "Cite this repository".
 
 ## Relacionado
 
-[API y datos abiertos](https://dolaramerica.com/es/api/) · [Servidor MCP](https://github.com/outletvinosybebidas-svg/dolaramerica-mcp) · [Dólar blue](https://dolaramerica.com/es/argentina/dolar-blue/) · [Riesgo país](https://dolaramerica.com/es/argentina/riesgo-pais/)
+[Dataset en Kaggle](https://www.kaggle.com/datasets/ignaciospagnoli/latin-america-usd-exchange-rates-daily) · [API y datos abiertos](https://dolaramerica.com/es/api/) · [Servidor MCP](https://github.com/outletvinosybebidas-svg/dolaramerica-mcp) · [Dólar blue](https://dolaramerica.com/es/argentina/dolar-blue/) · [Riesgo país](https://dolaramerica.com/es/argentina/riesgo-pais/)
