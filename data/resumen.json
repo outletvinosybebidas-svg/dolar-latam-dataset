@@ -3,19 +3,19 @@
   "licencia": "CC BY 4.0",
   "archivos": {
     "dolar-latam-diario.csv": {
-      "filas": 7298,
+      "filas": 7322,
       "desde": "2025-10-16",
-      "hasta": "2026-12-30"
+      "hasta": "2026-12-31"
     },
     "argentina-dolar-blue.csv": {
-      "filas": 5840,
+      "filas": 5841,
       "desde": "2011-01-03",
-      "hasta": "2026-12-29"
+      "hasta": "2026-12-30"
     },
     "argentina-riesgo-pais.csv": {
-      "filas": 7777,
+      "filas": 7778,
       "desde": "1999-01-22",
-      "hasta": "2026-12-29"
+      "hasta": "2026-12-30"
     }
   }
 }

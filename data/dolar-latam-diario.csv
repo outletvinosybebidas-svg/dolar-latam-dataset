@@ -332,6 +332,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,ar,Argentina,ARS,oficial,1655
 2026-12-29,ar,Argentina,ARS,oficial,1655
 2026-12-30,ar,Argentina,ARS,oficial,1655
+2026-12-31,ar,Argentina,ARS,oficial,1655
 2026-02-01,ar,Argentina,ARS,blue,1470
 2026-02-02,ar,Argentina,ARS,blue,1470
 2026-02-03,ar,Argentina,ARS,blue,1450
@@ -664,7 +665,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,ar,Argentina,ARS,blue,1705
 2026-12-28,ar,Argentina,ARS,blue,1720
 2026-12-29,ar,Argentina,ARS,blue,1720
-2026-12-30,ar,Argentina,ARS,blue,1720
+2026-12-30,ar,Argentina,ARS,blue,1715
+2026-12-31,ar,Argentina,ARS,blue,1715
 2026-02-01,ar,Argentina,ARS,bolsa,1464.6
 2026-02-02,ar,Argentina,ARS,bolsa,1464.6
 2026-02-03,ar,Argentina,ARS,bolsa,1464.9
@@ -997,7 +999,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,ar,Argentina,ARS,bolsa,1664.8
 2026-12-28,ar,Argentina,ARS,bolsa,1652
 2026-12-29,ar,Argentina,ARS,bolsa,1652.7
-2026-12-30,ar,Argentina,ARS,bolsa,1652.7
+2026-12-30,ar,Argentina,ARS,bolsa,1667.5
+2026-12-31,ar,Argentina,ARS,bolsa,1667.5
 2026-02-01,ar,Argentina,ARS,contadoconliqui,1499.4
 2026-02-02,ar,Argentina,ARS,contadoconliqui,1499.4
 2026-02-03,ar,Argentina,ARS,contadoconliqui,1496.6
@@ -1330,7 +1333,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,ar,Argentina,ARS,contadoconliqui,1751.3
 2026-12-28,ar,Argentina,ARS,contadoconliqui,1743.5
 2026-12-29,ar,Argentina,ARS,contadoconliqui,1741.1
-2026-12-30,ar,Argentina,ARS,contadoconliqui,1741.1
+2026-12-30,ar,Argentina,ARS,contadoconliqui,1750.6
+2026-12-31,ar,Argentina,ARS,contadoconliqui,1750.6
 2026-02-01,ar,Argentina,ARS,mayorista,1447
 2026-02-02,ar,Argentina,ARS,mayorista,1447
 2026-02-03,ar,Argentina,ARS,mayorista,1446
@@ -1664,6 +1668,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,ar,Argentina,ARS,mayorista,1630
 2026-12-29,ar,Argentina,ARS,mayorista,1630
 2026-12-30,ar,Argentina,ARS,mayorista,1630
+2026-12-31,ar,Argentina,ARS,mayorista,1630
 2026-02-01,ar,Argentina,ARS,cripto,1528.2
 2026-02-02,ar,Argentina,ARS,cripto,1528.2
 2026-02-03,ar,Argentina,ARS,cripto,1497.8
@@ -1996,7 +2001,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,ar,Argentina,ARS,cripto,1749.86
 2026-12-28,ar,Argentina,ARS,cripto,1748.74
 2026-12-29,ar,Argentina,ARS,cripto,1742
-2026-12-30,ar,Argentina,ARS,cripto,1743.03
+2026-12-30,ar,Argentina,ARS,cripto,1752.73
+2026-12-31,ar,Argentina,ARS,cripto,1756.6
 2026-02-01,ar,Argentina,ARS,tarjeta,1904.5
 2026-02-02,ar,Argentina,ARS,tarjeta,1904.5
 2026-02-03,ar,Argentina,ARS,tarjeta,1904.5
@@ -2330,6 +2336,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,ar,Argentina,ARS,tarjeta,2151.5
 2026-12-29,ar,Argentina,ARS,tarjeta,2151.5
 2026-12-30,ar,Argentina,ARS,tarjeta,2151.5
+2026-12-31,ar,Argentina,ARS,tarjeta,2151.5
 2025-12-22,br,Brasil,BRL,usd,5.593
 2025-12-23,br,Brasil,BRL,usd,5.5303
 2025-12-24,br,Brasil,BRL,usd,5.523
@@ -2674,7 +2681,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,br,Brasil,BRL,usd,5.6436
 2026-12-28,br,Brasil,BRL,usd,5.672
 2026-12-29,br,Brasil,BRL,usd,5.6739
-2026-12-30,br,Brasil,BRL,usd,5.6613
+2026-12-30,br,Brasil,BRL,usd,5.7054
+2026-12-31,br,Brasil,BRL,usd,5.7076
 2026-01-14,mx,México,MXN,usd,17.8045
 2026-01-15,mx,México,MXN,usd,17.6589
 2026-01-16,mx,México,MXN,usd,17.6405
@@ -3020,7 +3028,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,mx,México,MXN,usd,19.8568
 2026-12-28,mx,México,MXN,usd,19.8914
 2026-12-29,mx,México,MXN,usd,19.906
-2026-12-30,mx,México,MXN,usd,19.9205
+2026-12-30,mx,México,MXN,usd,20.0105
+2026-12-31,mx,México,MXN,usd,20.0389
 2025-10-16,cl,Chile,CLP,usd,956.01
 2025-10-17,cl,Chile,CLP,usd,956.5
 2025-10-20,cl,Chile,CLP,usd,951.02
@@ -3370,7 +3379,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,cl,Chile,CLP,usd,1013.83
 2026-12-28,cl,Chile,CLP,usd,1017.73
 2026-12-29,cl,Chile,CLP,usd,1026.8
-2026-12-30,cl,Chile,CLP,usd,1025.55
+2026-12-30,cl,Chile,CLP,usd,1023.45
+2026-12-31,cl,Chile,CLP,usd,1022.55
 2026-01-13,co,Colombia,COP,usd,3688.36
 2026-01-14,co,Colombia,COP,usd,3675.29
 2026-01-15,co,Colombia,COP,usd,3690.75
@@ -3716,7 +3726,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,co,Colombia,COP,usd,3381.76
 2026-12-28,co,Colombia,COP,usd,3415.91
 2026-12-29,co,Colombia,COP,usd,3426.32
-2026-12-30,co,Colombia,COP,usd,3408.5
+2026-12-30,co,Colombia,COP,usd,3483.19
+2026-12-31,co,Colombia,COP,usd,3465.28
 2026-07-31,ve,Venezuela,VES,oficial,746.6297
 2026-08-01,ve,Venezuela,VES,oficial,746.6297
 2026-08-02,ve,Venezuela,VES,oficial,746.6297
@@ -3870,6 +3881,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,ve,Venezuela,VES,oficial,949.2226
 2026-12-29,ve,Venezuela,VES,oficial,950.0484
 2026-12-30,ve,Venezuela,VES,oficial,950.6469
+2026-12-31,ve,Venezuela,VES,oficial,950.6469
 2026-07-31,ve,Venezuela,VES,paralelo,837.701202
 2026-08-01,ve,Venezuela,VES,paralelo,839.046105
 2026-08-02,ve,Venezuela,VES,paralelo,842.357747
@@ -4010,7 +4022,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,ve,Venezuela,VES,paralelo,1102.727238
 2026-12-28,ve,Venezuela,VES,paralelo,1099.534516
 2026-12-29,ve,Venezuela,VES,paralelo,1101.056204
-2026-12-30,ve,Venezuela,VES,paralelo,1099.832908
+2026-12-30,ve,Venezuela,VES,paralelo,1115.636531
+2026-12-31,ve,Venezuela,VES,paralelo,1126.32322
 2026-01-09,uy,Uruguay,UYU,usd,40.1798
 2026-01-11,uy,Uruguay,UYU,usd,40.2044
 2026-01-12,uy,Uruguay,UYU,usd,40.2266
@@ -4357,6 +4370,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,uy,Uruguay,UYU,usd,42.65
 2026-12-29,uy,Uruguay,UYU,usd,42.65
 2026-12-30,uy,Uruguay,UYU,usd,42.65
+2026-12-31,uy,Uruguay,UYU,usd,42.65
 2026-01-09,bo,Bolivia,BOB,oficial,7.0983
 2026-01-11,bo,Bolivia,BOB,oficial,7.1026
 2026-01-12,bo,Bolivia,BOB,oficial,7.1126
@@ -4702,7 +4716,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,bo,Bolivia,BOB,oficial,11.68
 2026-12-28,bo,Bolivia,BOB,oficial,11.68
 2026-12-29,bo,Bolivia,BOB,oficial,11.69
-2026-12-30,bo,Bolivia,BOB,oficial,11.69
+2026-12-30,bo,Bolivia,BOB,oficial,11.8
+2026-12-31,bo,Bolivia,BOB,oficial,11.8
 2026-07-31,bo,Bolivia,BOB,binance,12.01
 2026-08-01,bo,Bolivia,BOB,binance,11.69
 2026-08-02,bo,Bolivia,BOB,binance,11.7
@@ -4843,7 +4858,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,bo,Bolivia,BOB,binance,11.9
 2026-12-28,bo,Bolivia,BOB,binance,11.94
 2026-12-29,bo,Bolivia,BOB,binance,12.05
-2026-12-30,bo,Bolivia,BOB,binance,12.04
+2026-12-30,bo,Bolivia,BOB,binance,12
+2026-12-31,bo,Bolivia,BOB,binance,12.01
 2026-01-24,pe,Perú,PEN,usd,3.328995
 2026-01-25,pe,Perú,PEN,usd,3.328995
 2026-01-26,pe,Perú,PEN,usd,3.34821
@@ -5176,7 +5192,8 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-27,pe,Perú,PEN,usd,3.4866
 2026-12-28,pe,Perú,PEN,usd,3.4883
 2026-12-29,pe,Perú,PEN,usd,3.4971
-2026-12-30,pe,Perú,PEN,usd,3.5061
+2026-12-30,pe,Perú,PEN,usd,3.4971
+2026-12-31,pe,Perú,PEN,usd,3.4971
 2026-01-25,do,República Dominicana,DOP,usd,62.5185
 2026-01-26,do,República Dominicana,DOP,usd,63
 2026-01-27,do,República Dominicana,DOP,usd,62.95
@@ -5509,6 +5526,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,do,República Dominicana,DOP,usd,60.792451
 2026-12-29,do,República Dominicana,DOP,usd,60.886313
 2026-12-30,do,República Dominicana,DOP,usd,60.947691
+2026-12-31,do,República Dominicana,DOP,usd,61.113504
 2026-01-21,py,Paraguay,PYG,usd,6693.23
 2026-01-22,py,Paraguay,PYG,usd,6737.405
 2026-01-23,py,Paraguay,PYG,usd,6686.23
@@ -5843,6 +5861,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,py,Paraguay,PYG,usd,6190.234617
 2026-12-29,py,Paraguay,PYG,usd,6197.658861
 2026-12-30,py,Paraguay,PYG,usd,6186.307607
+2026-12-31,py,Paraguay,PYG,usd,6195.288712
 2026-01-22,cr,Costa Rica,CRC,usd,493.387
 2026-01-23,cr,Costa Rica,CRC,usd,494.7405
 2026-01-24,cr,Costa Rica,CRC,usd,491.102
@@ -6176,6 +6195,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,cr,Costa Rica,CRC,usd,443.14939
 2026-12-29,cr,Costa Rica,CRC,usd,443.781781
 2026-12-30,cr,Costa Rica,CRC,usd,443.594571
+2026-12-31,cr,Costa Rica,CRC,usd,444.785468
 2026-01-22,gt,Guatemala,GTQ,usd,7.66819
 2026-01-23,gt,Guatemala,GTQ,usd,7.674385
 2026-01-24,gt,Guatemala,GTQ,usd,7.61635
@@ -6509,6 +6529,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,gt,Guatemala,GTQ,usd,7.656123
 2026-12-29,gt,Guatemala,GTQ,usd,7.663616
 2026-12-30,gt,Guatemala,GTQ,usd,7.667288
+2026-12-31,gt,Guatemala,GTQ,usd,7.668088
 2026-01-25,hn,Honduras,HNL,usd,26.1749
 2026-01-26,hn,Honduras,HNL,usd,26.33515
 2026-01-27,hn,Honduras,HNL,usd,26.46
@@ -6842,6 +6863,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,hn,Honduras,HNL,usd,26.84034
 2026-12-29,hn,Honduras,HNL,usd,26.87697
 2026-12-30,hn,Honduras,HNL,usd,26.861628
+2026-12-31,hn,Honduras,HNL,usd,26.855195
 2026-01-25,ni,Nicaragua,NIO,usd,36.5135
 2026-01-26,ni,Nicaragua,NIO,usd,36.74105
 2026-01-27,ni,Nicaragua,NIO,usd,36.7
@@ -7175,6 +7197,7 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,ni,Nicaragua,NIO,usd,36.79456
 2026-12-29,ni,Nicaragua,NIO,usd,36.846007
 2026-12-30,ni,Nicaragua,NIO,usd,36.830101
+2026-12-31,ni,Nicaragua,NIO,usd,36.830299
 2026-08-19,pa,Panamá,PAB,usd,1
 2026-08-20,pa,Panamá,PAB,usd,1
 2026-08-21,pa,Panamá,PAB,usd,1
@@ -7297,3 +7320,4 @@ fecha,codigo,pais,moneda,tipo,venta
 2026-12-28,pa,Panamá,PAB,usd,1
 2026-12-29,pa,Panamá,PAB,usd,1
 2026-12-30,pa,Panamá,PAB,usd,1
+2026-12-31,pa,Panamá,PAB,usd,1
