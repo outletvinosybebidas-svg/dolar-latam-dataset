@@ -333,6 +333,7 @@ fecha,tipo,venta
 2026-12-29,oficial,1655
 2026-12-30,oficial,1655
 2026-12-31,oficial,1655
+2027-01-01,oficial,1655
 2026-02-01,blue,1470
 2026-02-02,blue,1470
 2026-02-03,blue,1450
@@ -667,6 +668,7 @@ fecha,tipo,venta
 2026-12-29,blue,1720
 2026-12-30,blue,1715
 2026-12-31,blue,1715
+2027-01-01,blue,1715
 2026-02-01,bolsa,1464.6
 2026-02-02,bolsa,1464.6
 2026-02-03,bolsa,1464.9
@@ -1001,6 +1003,7 @@ fecha,tipo,venta
 2026-12-29,bolsa,1652.7
 2026-12-30,bolsa,1667.5
 2026-12-31,bolsa,1667.5
+2027-01-01,bolsa,1667.5
 2026-02-01,contadoconliqui,1499.4
 2026-02-02,contadoconliqui,1499.4
 2026-02-03,contadoconliqui,1496.6
@@ -1335,6 +1338,7 @@ fecha,tipo,venta
 2026-12-29,contadoconliqui,1741.1
 2026-12-30,contadoconliqui,1750.6
 2026-12-31,contadoconliqui,1750.6
+2027-01-01,contadoconliqui,1750.6
 2026-02-01,mayorista,1447
 2026-02-02,mayorista,1447
 2026-02-03,mayorista,1446
@@ -1669,6 +1673,7 @@ fecha,tipo,venta
 2026-12-29,mayorista,1630
 2026-12-30,mayorista,1630
 2026-12-31,mayorista,1630
+2027-01-01,mayorista,1630
 2026-02-01,cripto,1528.2
 2026-02-02,cripto,1528.2
 2026-02-03,cripto,1497.8
@@ -2002,7 +2007,8 @@ fecha,tipo,venta
 2026-12-28,cripto,1748.74
 2026-12-29,cripto,1742
 2026-12-30,cripto,1752.73
-2026-12-31,cripto,1756.6
+2026-12-31,cripto,1763.87
+2027-01-01,cripto,1768.75
 2026-02-01,tarjeta,1904.5
 2026-02-02,tarjeta,1904.5
 2026-02-03,tarjeta,1904.5
@@ -2337,3 +2343,4 @@ fecha,tipo,venta
 2026-12-29,tarjeta,2151.5
 2026-12-30,tarjeta,2151.5
 2026-12-31,tarjeta,2151.5
+2027-01-01,tarjeta,2151.5
